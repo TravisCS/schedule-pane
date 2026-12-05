@@ -1,0 +1,5 @@
+{
+  "name": "schedule-pane",
+  "owner": { "name": "TravisCS" },
+  "plugins": [{ "name": "eta-schedule", "source": "./" }]
+}

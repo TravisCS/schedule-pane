@@ -1,0 +1,6 @@
+{
+  "name": "eta-schedule",
+  "version": "0.3.0",
+  "description": "A Schedule pane beside the chat: each part of the work with its status and estimate. It shows a finish time only while work is really running, says when it is waiting on you or nothing is running, and marks every time as an estimate with its source.",
+  "types": "./types/index.d.ts"
+}
