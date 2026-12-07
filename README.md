@@ -10,7 +10,7 @@ In the Claude desktop app (Code tab): click **+** next to the prompt box, then *
 **Add marketplace**, and enter:
 
 ```
-TravisCS/claude-schedule-pane
+TravisCS/schedule-pane
 ```
 
 Then click **Add plugin** for **eta-schedule**. Start a new chat in the Code tab. Type `/eta` to open
@@ -19,7 +19,7 @@ the pane.
 In a terminal session of Claude Code instead:
 
 ```
-/plugin install eta-schedule --marketplace TravisCS/claude-schedule-pane
+/plugin install eta-schedule --marketplace TravisCS/schedule-pane
 ```
 
 Answer `y` to add the marketplace, then press Enter for the user scope.
